@@ -3,7 +3,7 @@ Analysis of CIC-DUX4 ChIP-seq and RNA-seq data
 
 This repository houses the code used to analyze ChIP-seq data and RNA-seq data described in Thomas & Luck et al (2023).
 These scripts are not plug-and-play, but are meant to provide transparency into how we analyzed the data.
-With questions, contact Cuyler Luck at Cuyler.Luck@ucsf.edu or Ross Okimoto at Ross.Okimoto@ucsf.edu.
+With questions, contact Cuyler Luck at cuyler@stanford.edu or Ross Okimoto at Ross.Okimoto@ucsf.edu.
 
 The files contain code as follows:
 
